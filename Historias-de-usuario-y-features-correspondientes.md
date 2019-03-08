@@ -20,9 +20,9 @@
 19. Yo como jugador quiero que haya un archivo con las configuraciones necesarias para no ingresarlas manualmente
 20. Yo como jugador quiero que haya un boton de confirmacion para finalizar mi turno
 21. Yo como jugador quiero que si pierdo mi turno se me de la opcion de consultar al experto o repetir la palabra para no perder por un fallo
-22. Yo como jugador quiero que un erudito valide mi palabra si no esta en el diccionario para que no perder el turno injustamente
+22. _Eliminada_
 23. Yo como jugador quiero, si el experto valida mi palabra, que esta se agregue al diccionario para que el error no pase de nuevo
-24. Yo como jugador quiero que el experto reciba un sms para facilitar la comunicacion
+24. Yo como jugador quiero que el experto reciba un sms para valide mi palabra si la fallé
 25. Yo como experto quiero poder responder al mensaje que recibo para validar la palabra
 26. Yo como jugador quiero ver el estado de la cuadricula conforme se forman palabras para estar actualizado
 27. Yo como jugador quiero que el juego se acabe cuando alguno se quede sin letras para que haya un fin
