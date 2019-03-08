@@ -27,6 +27,7 @@
 26. Yo como jugador quiero ver el estado de la cuadricula conforme se forman palabras para estar actualizado
 27. Yo como jugador quiero que el juego se acabe cuando alguno se quede sin letras para que haya un fin
 28. Yo como jugador quiero ganar puntos para ganar la partida
+29. Yo como jugador quiero tener un menú para acceder a los diferentes modos de juego
 # Features
 * Sistema validación de palabras 13
 * Sistema de administración de fichas 2,6,10,11
@@ -34,5 +35,5 @@
 * Sistema de puntaje 8, 9, 12, 27
 * Sistema multijugador 14, 15, 17, 4 
 * Sistema de comunicación 22,24, 25
-* GUI 1, 7, 16, 18, 20, 21, 26
+* GUI 1, 7, 16, 18, 20, 21, 26, 29
 * Base de datos 19, 23
