@@ -1,3 +1,4 @@
+# Historias de usuario
 1. Yo como jugador quiero un tablero de 15x15 para posicionar mis fichas
 2. Yo como jugador quiero tener un set de letras para formar palabras
 3. Yo como jugador quiero poder formar palabras para ganar puntos
@@ -21,7 +22,9 @@
 21. Yo como jugador quiero que si pierdo mi turno se me de la opcion de consultar al experto o repetir la palabra para no perder por un fallo
 22. Yo como jugador quiero que un erudito valide mi palabra si no esta en el diccionario para que no perder el turno injustamente
 23. Yo como jugador quiero, si el experto valida mi palabra, que esta se agregue al diccionario para que el error no pase de nuevo
-23. Yo como jugador quiero que el experto reciba un sms para facilitar la comunicacion
-24. Yo como experto quiero poder responder al mensaje que recibo para validar la palabra
-25. Yo como jugador quiero ver el estado de la cuadricula conforme se forman palabras para estar actualizado
-26. Yo como jugador quiero que el juego se acabe cuando alguno se quede sin letras para que haya un fin
+24. Yo como jugador quiero que el experto reciba un sms para facilitar la comunicacion
+25. Yo como experto quiero poder responder al mensaje que recibo para validar la palabra
+26. Yo como jugador quiero ver el estado de la cuadricula conforme se forman palabras para estar actualizado
+27. Yo como jugador quiero que el juego se acabe cuando alguno se quede sin letras para que haya un fin
+# Features
+* 
