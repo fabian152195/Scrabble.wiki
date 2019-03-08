@@ -1,7 +1,7 @@
 # Historias de usuario
 1. Yo como jugador quiero un tablero de 15x15 para posicionar mis fichas
 2. Yo como jugador quiero tener un set de letras para formar palabras
-3. Yo como jugador quiero poder formar palabras para ganar puntos
+3. Yo como jugador quiero poder formar palabras para progresar
 4. Yo como jugador quiero poder jugar con 2, 3 o 4 personas para jugar con mis amigos
 5. Yo como jugador quiero tener varias formas de armar mis palabras para tener mas opciones de combinaciones de palabras
 6. Yo como jugador quiero que las fichas iniciales sean escogidas aleatoriamente para que el juego inicie justo
@@ -26,6 +26,7 @@
 25. Yo como experto quiero poder responder al mensaje que recibo para validar la palabra
 26. Yo como jugador quiero ver el estado de la cuadricula conforme se forman palabras para estar actualizado
 27. Yo como jugador quiero que el juego se acabe cuando alguno se quede sin letras para que haya un fin
+28. Yo como jugador quiero ganar puntos para ganar la partida
 # Features
 * Sistema validación de palabras 13
 * Sistema de administración de fichas 2,6,10,11
