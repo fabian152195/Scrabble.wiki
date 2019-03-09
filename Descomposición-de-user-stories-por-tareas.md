@@ -86,7 +86,6 @@
 * Crear el properties file necesario
 * Implementar funciones que lean el properties file
 ## 23.
-* Crear base de datos
 * Crear diccionario estándar en .txt
 * Implementar función de búsqueda  
 * Implementar función de añadir palabras al diccionario
