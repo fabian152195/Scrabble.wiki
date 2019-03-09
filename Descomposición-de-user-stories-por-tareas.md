@@ -43,8 +43,7 @@
 * Solicitar el codigo respectivo cada vez que se requiera ingresar a una sala
 * Servidor valida solicitudes de ingreso a partida 
 ## 4.
-* Establecer un maximo de personas para jugar = 4
-* Establecer un mínimo de personas para jugar = 2
+* Establecer un maximo y un mínimo de personas
 # Sistema de comunicación
 ## 22. 
 * Eliminada
