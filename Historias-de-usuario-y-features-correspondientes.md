@@ -32,7 +32,7 @@
 * Sistema validación de palabras 13
 * Sistema de administración de fichas 2,6,10,11
 * Sistema de reconocimiento de palabras 5,3
-* Sistema de puntaje 8, 9, 12, 27
+* Sistema de puntaje 8, 9, 12
 * Sistema multijugador 14, 15, 17, 4 
 * Sistema de comunicación 22,24, 25
 * GUI 1, 7, 16, 18, 20, 21, 26, 29
