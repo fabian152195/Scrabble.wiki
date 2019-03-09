@@ -20,7 +20,6 @@
 * Enviar indicador de juego finalizado al sistema de puntaje
 ## 11.
 * Crear clase ficha con sus respectivos atributos y métodos
-* Sistema de puntaje
 # Sistema de puntaje
 ## 8.
 * Hacer una función que reciba una palabra, la descomponga en letras y retorne los puntos de dicha palabra
