@@ -1,0 +1,1 @@
+A continuación el diagrama de arquitectura utlizado:
