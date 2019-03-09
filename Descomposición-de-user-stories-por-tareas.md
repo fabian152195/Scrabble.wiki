@@ -13,7 +13,7 @@
 *  Hacer función que reconozca todos los grupos de palabras hechos cada vez que se presiona el botón scrabble
 ## 5. 
 * Agregar la funcionalidad a la función del user story 3 de se puedan reconocer las palabras vertical y horizontalmente
-## 10.  (? Solo si hay fichas universales
+## 10.
 * Crear clase lista de fichas
 * Crear instancia fichas totales
 * verificar cantidad de fichas totales
@@ -29,8 +29,6 @@
 ## 12.
 * Hacer clase jugador tomando en cuenta el puntaje
 * Por solicitud aumentar n el puntaje de un jugador
-## 27.  (? Solo si hay fichas personales
-* Agregar atributo cantidad de fichas a la clase jugador (? / o 
 # Sistema multijugador
 ## 14. 
 * Crear los canales de comunicación por sockets
