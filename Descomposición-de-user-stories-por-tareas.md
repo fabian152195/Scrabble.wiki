@@ -16,8 +16,6 @@
 ## 10.
 * Crear clase lista de fichas
 * Crear instancia fichas totales
-* verificar cantidad de fichas totales
-* Enviar indicador de juego finalizado al sistema de puntaje
 ## 11.
 * Crear clase ficha con sus respectivos atributos y métodos
 # Sistema de puntaje
