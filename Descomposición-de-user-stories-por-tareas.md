@@ -1,7 +1,7 @@
 # Sistema de validacion de palabras
 ## 13.
 * Crear una funcion que al recibir una palabra busque si pertenece al diccionario y retorne un booleano.
-* Sistema de administracion de fichas
+# Sistema de administracion de fichas
 ## 2.
 * Cuando el cliente solicita al servidor asignar n fichas a un jugador
 * Crear un mensaje que se pueda enviar al cliente mediante el servidor con las fichas asignadas
