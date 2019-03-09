@@ -25,7 +25,7 @@
 24. Yo como jugador quiero que el experto reciba un sms para valide mi palabra si la fallé
 25. Yo como experto quiero poder responder al mensaje que recibo para validar la palabra
 26. Yo como jugador quiero ver el estado de la cuadricula conforme se forman palabras para estar actualizado
-27. Yo como jugador quiero que el juego se acabe cuando alguno se quede sin letras para que haya un fin
+27. _Eliminada_
 28. Yo como jugador quiero ganar puntos para ganar la partida
 29. Yo como jugador quiero tener un menú para acceder a los diferentes modos de juego
 # Features
