@@ -1,1 +1,1 @@
-![Diagrama de Componentes](https://github.com/fabian152195/Scrabble/blob/master/images/Diagrama%20de%20Componentes.png)
+![Diagrama Componentes](https://github.com/fabian152195/Scrabble/blob/master/Diagrama%20Componentes.png)
