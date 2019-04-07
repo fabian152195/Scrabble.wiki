@@ -7,17 +7,17 @@
 * Crear un mensaje que se pueda enviar al cliente mediante el servidor con las fichas asignadas
 * Enviar el mensaje :)
 ## 6.
-* Crear función que recibe una lista de fichas en el servidor y retornarla aleatorizada a
-# Sistema de reconocimiento de palabras
-## 3.
-*  Hacer función que reconozca todos los grupos de palabras hechos cada vez que se presiona el botón scrabble
-## 5. 
-* Agregar la funcionalidad a la función del user story 3 de se puedan reconocer las palabras vertical y horizontalmente
+* Crear función que recibe una lista de fichas en el servidor y retornarla aleatorizada al jugador.
 ## 10.
 * Crear clase lista de fichas
 * Crear instancia fichas totales
 ## 11.
 * Crear clase ficha con sus respectivos atributos y métodos
+# Sistema de reconocimiento de palabras
+## 3.
+*  Hacer función que reconozca todos los grupos de palabras hechos cada vez que se presiona el botón scrabble
+## 5. 
+* Agregar la funcionalidad a la función del user story 3 de se puedan reconocer las palabras vertical y horizontalmente
 # Sistema de puntaje
 ## 8.
 * Hacer una función que reciba una palabra, la descomponga en letras y retorne los puntos de dicha palabra
@@ -89,4 +89,3 @@
 * Crear diccionario estándar en .txt
 * Implementar función de búsqueda  
 * Implementar función de añadir palabras al diccionario
-
