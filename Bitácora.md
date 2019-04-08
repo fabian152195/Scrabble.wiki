@@ -2,46 +2,61 @@
 * [Todos] Planificación
 
 # Sábado 9/3
-* [Kevin] Tareas en issues
-* [Tomás] Investigación de archivos txt
 * [Fabián] Planteamiento server
+* [Kevin] Tareas en issues
+* [Sebastián] Análisis de reglas Scrabble
+* [Tomás] Investigación de archivos txt
 
 # Miércoles 13/3
 * [Todos] Seguimiento de avances
-* [Fabián] Planteamiento server
-
 
 # Viernes 15/3 
-* [Kevin] Tareas en issues
+* [Fabián] Planteamiento server
+* [Kevin] Interfaz en QT
+* [Sebastián] Funciones, clases y atributos básicos
 
 # Lunes 18/3
-* [Todos] Planificación
+* [Fabián] Desarrollo server
+* [Kevin] Interfaz en QT
+* [Sebastián] Funciones, clases y atributos básicos
+
 
 # Martes 19/3
-* Kevin Tareas en issues
+* [Fabián] Desarrollo server
+* [Kevin] Interfaz en QT
+* [Sebastián] Debugeo de punteros
+
 
 # Jueves 21/3
-* [Todos] Planificación
+* [Fabián] Desarrollo server
 
 # Viernes 29/3
+* [Fabián] Diagrama de componentes y criticalidad
+* [Kevin] Sockets
 
 # Lunes 1/4
+* [Fabián] Desarrollo server
+* [Kevin] Sockets
 * [Sebastián] Identificación de palabras y manejo de punteros
 * [Tomás] Diccionario y validación
 
 # Martes 2/4
+* [Fabián] Debugeo de server
 * [Sebastián] Identificación de palabras y manejo de punteros
 * [Tomás] Diccionario y validación
 
 # Miércoles 3/4
+* [Fabián] Debugeo de server
 * [Sebastián] Identificación de palabras y manejo de punteros
 * [Tomás] Pruebas unitarias
 
 #Jueves 4/4
+* [Fabián] Power NAP
 * [Sebastián] Identificación de palabras y manejo de punteros
 * [Tomás] Pruebas unitarias
 
 # Viernes 5/4
+* [Fabián] Debugeo 
 * [Sebastián] Identificación de palabras y manejo de punteros
 * [Tomás] Pruebas unitarias
 
