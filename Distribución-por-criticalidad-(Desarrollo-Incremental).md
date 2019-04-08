@@ -1,0 +1,1 @@
+![Criticalidad](https://github.com/fabian152195/Scrabble/blob/master/images/Criticalidad.jpg)
