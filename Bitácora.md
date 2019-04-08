@@ -12,13 +12,14 @@
 
 # Viernes 15/3 
 * [Fabián] Planteamiento server
-* [Kevin] Interfaz en QT
+* [Kevin] Comunicación Json
 * [Sebastián] Funciones, clases y atributos básicos
+* [Tomás] Archivos txt
 
 # Lunes 18/3
-* [Fabián] Desarrollo server
-* [Kevin] Interfaz en QT
+* [Fabián y Kevin] Desarrollo de server y Json
 * [Sebastián] Funciones, clases y atributos básicos
+* [Tomás] Archivos txt
 
 
 # Martes 19/3
