@@ -43,21 +43,25 @@
 
 # Martes 2/4
 * [Fabián] Debugeo de server
+* [Kevin] Conexión de Sockets-Cliente
 * [Sebastián] Identificación de palabras y manejo de punteros
 * [Tomás] Diccionario y validación
 
 # Miércoles 3/4
 * [Fabián] Debugeo de server
+* [Kevin] Conexión de Sockets-Cliente
 * [Sebastián] Identificación de palabras y manejo de punteros
 * [Tomás] Pruebas unitarias
 
-#Jueves 4/4
+# Jueves 4/4
 * [Fabián] Power NAP
+* [Kevin] Conexión de Sockets-Cliente
 * [Sebastián] Identificación de palabras y manejo de punteros
 * [Tomás] Pruebas unitarias
 
 # Viernes 5/4
 * [Fabián] Debugeo 
+* [Kevin] Conexión arduino
 * [Sebastián] Identificación de palabras y manejo de punteros
 * [Tomás] Pruebas unitarias
 
